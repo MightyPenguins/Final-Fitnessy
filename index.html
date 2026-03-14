@@ -1,6 +1,28 @@
 <!doctype html>
 <html lang="en">
-  <head>
+ <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+
+<script>
+  // Your Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyAyGYRT6MjWStQiVZwj_P3obTh_oCuSguc",
+    authDomain: "gen-lang-client-0999884567.firebaseapp.com",
+    projectId: "gen-lang-client-0999884567",
+    storageBucket: "gen-lang-client-0999884567.firebasestorage.app",
+    messagingSenderId: "643907907761",
+    appId: "1:643907907761:web:554a61c2fb23b1bd1e3290",
+    measurementId: "G-9KRLLFWLYC"
+  };
+
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+  
+  console.log("Firebase is ready!");
+</script> <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Google AI Studio App</title>
